@@ -1,17 +1,23 @@
 {
+  "name": "YouTube Intention Prompt",
+  "description": "Shows a one-time intention prompt when YouTube is first opened.",
+  "version": "1.0.0",
   "manifest_version": 3,
-  "name": "YouTube Mindful Browsing",
-  "version": "1.0",
-  "description": "Pause before YouTube to reflect on your intention",
-  "permissions": [
-    "activeTab"
-  ],
   "content_scripts": [
     {
       "matches": ["*://*.youtube.com/*"],
-      "js": ["content.js"],
-      "css": ["styles.css"],
-      "run_at": "document_start"
+      "js": [
+        "src/utils/session.js",
+        "src/utils/dom.js",
+        "src/prompt/prompt.js",
+        "src/navigation.js",
+        "src/keyHandlers.js",
+        "src/handleCancel.js",
+        "src/content.js"
+      ],
+      "css": ["src/prompt/prompt.css"],
+      "run_at": "document_idle"
     }
-  ]
+  ],
+  "permissions": []
 }

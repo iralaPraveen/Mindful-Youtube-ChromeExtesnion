@@ -1,0 +1,16 @@
+/* src/prompt/prompt.css */
+.youtube-intention-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.75);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 999999;
+}
+
+.intention-content   { max-width: 420px; padding: 30px; background:#fff; border-radius:8px; text-align: center; font-family: sans-serif; }
+.intention-title     { margin-top:0; }
+.intention-subtitle  { margin-bottom: 1rem; line-height: 1.4; }
+.intention-input     { width:100%; height:100px; resize:none; margin-bottom:1rem; }
+.intention-timer     { margin-bottom:1rem; font-weight:bold; }
+.intention-button    { padding:10px 20px; margin:5px; cursor:pointer; }
+.intention-button.disabled { opacity:.5; cursor:not-allowed; }
+.intention-button.cancel   { background:#f44336; color:#fff; }
